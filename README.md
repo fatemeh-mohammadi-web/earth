@@ -1,1 +1,1 @@
-# earth
+just build and run the project!
